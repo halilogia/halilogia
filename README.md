@@ -28,10 +28,6 @@ I build practical tools where **AI meets creative software** — with a particul
 
 I also make small tools for OCR and translation, image workflows, and creative experiments. [Browse all repositories →](https://github.com/halilogia?tab=repositories)
 
-## Open-source contribution
-
-I have submitted [Codex compatibility improvements to `mcp-for-blender`](https://github.com/ahujasid/mcp-for-blender/pull/373), including optional prompt context, MCP tool annotations, and focused tests. The pull request is currently awaiting maintainer review.
-
 ## What I care about
 
 - **Useful AI:** tools that help people do real work while keeping decisions visible and reversible.
