@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101629"/>
+      <stop offset=".55" stop-color="#17233B"/>
+      <stop offset="1" stop-color="#20214A"/>
+    </linearGradient>
+    <linearGradient id="line" x1="808" y1="74" x2="1090" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E0D1"/>
+      <stop offset="1" stop-color="#A995FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 193 -279 0 1004 145)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6E73E5" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#6E73E5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="24" fill="url(#glow)"/>
+  <path d="M0 278C188 233 297 351 482 297s233-137 366-91 194 63 352 4" stroke="#A995FF" stroke-opacity=".11" stroke-width="2"/>
+  <path d="M0 300c168-41 285 51 457 6 158-41 248-108 380-75 142 35 225 53 363 0" stroke="#72E0D1" stroke-opacity=".1" stroke-width="2"/>
+
+  <g font-family="'Segoe UI',Arial,sans-serif">
+    <text x="76" y="75" fill="#8FA0C2" font-size="14" font-weight="700" letter-spacing="4">PHILOSOPHY  ×  SOFTWARE</text>
+    <text x="72" y="157" fill="#F4F6FF" font-size="58" font-weight="700" letter-spacing="-2">Halil Emre</text>
+    <text x="76" y="202" fill="#C6CEE2" font-size="20">Curious about how ideas become useful tools.</text>
+    <rect x="76" y="239" width="5" height="34" rx="2.5" fill="#72E0D1"/>
+    <text x="95" y="261" fill="#B4C0D8" font-size="15" letter-spacing=".7">AI TOOLS  ·  SOFTWARE ARCHITECTURE  ·  CREATIVE TECH</text>
+  </g>
+
+  <g stroke="url(#line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M846 92 963 141l113-57M846 92l-4 128 121-79 39 112 74-169M842 220l119-79" opacity=".72"/>
+    <circle cx="846" cy="92" r="12" fill="#1A2941"/>
+    <circle cx="963" cy="141" r="16" fill="#1A2941"/>
+    <circle cx="1076" cy="84" r="11" fill="#1A2941"/>
+    <circle cx="842" cy="220" r="10" fill="#1A2941"/>
+    <circle cx="1002" cy="253" r="13" fill="#1A2941"/>
+    <circle cx="846" cy="92" r="3" fill="#72E0D1" stroke="none"/>
+    <circle cx="963" cy="141" r="4" fill="#A995FF" stroke="none"/>
+    <circle cx="1076" cy="84" r="3" fill="#72E0D1" stroke="none"/>
+    <circle cx="842" cy="220" r="3" fill="#A995FF" stroke="none"/>
+    <circle cx="1002" cy="253" r="4" fill="#72E0D1" stroke="none"/>
+  </g>
+  <circle cx="1135" cy="193" r="3" fill="#A995FF" opacity=".7"/>
+  <circle cx="800" cy="155" r="2" fill="#72E0D1" opacity=".8"/>
+</svg>
