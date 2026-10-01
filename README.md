@@ -22,7 +22,6 @@ I build practical tools where **AI meets creative software** — with a particul
 | --- | --- |
 | [**Godot AI Sidebar**](https://github.com/halilogia/Godot-AI-Sidebar) | An AI game-development agent inside Godot, built around scene awareness, surgical edits, and editor-native undo/redo. |
 | [**Blender Copilot**](https://github.com/halilogia/Blender-Copilot) | A native AI agent for Blender with scene inspection and controlled, undoable edits. |
-| [**CtxZip**](https://github.com/halilogia/CtxZip) | A local-first tool for organizing AI coding sessions into useful, token-aware context. |
 | [**GravityGuard**](https://github.com/halilogia/GravityGuard) | Guardrails that help AI coding workflows respect secrets, architecture rules, and test integrity. |
 | [**ArchAcademy**](https://github.com/halilogia/ArchAcademy) | An interactive way to explore software architecture, design patterns, and engineering trade-offs. |
 
